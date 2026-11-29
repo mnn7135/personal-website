@@ -25,6 +25,7 @@ export default function DataGraphsPage() {
                 liveData={liveWeatherData ?? []}
                 historicalData={historicalWeatherData ?? []}
             />
+            <br></br>
         </div>
     );
 }

@@ -98,7 +98,7 @@ export default class IWeatherAnalysisService {
         }
 
         if (alertMessages.length == 0) {
-            alertMessages.push(this.config.NO_ALERTS);
+            // alertMessages.push(this.config.NO_ALERTS);
         }
 
         return alertMessages;

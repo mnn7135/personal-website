@@ -5,6 +5,15 @@ export interface IAppConfig {
     PERSONAL_IMG_SRC: string;
     PERSONAL_IMG_ALT: string;
 
+    /** Nav Menu */
+    WEBSITE_NAME: string;
+    WEATHER_LOCATION: string;
+    HOME_DESCRIPTION: string;
+    WEATHER_GRAPHS_DESCRIPTION: string;
+    ABOUT_DESCRIPTION: string;
+    WEATHER_RADAR_DESCRIPTION: string;
+    CONTACT_DESCRIPTION: string;
+
     /** Weather Page */
     WEATHER_TITLE: string;
     RIGHT_NOW_SECTION: string;
@@ -53,6 +62,7 @@ export interface IAppConfig {
     /** About Page */
     CONTACT_TITLE: string;
     CONTACT_TEXT: string;
+    CONTACT_WEATHERWOLF_INFO: string;
     CONTACT_TITLE_SUBMIT_STATION: string;
     CONTACT_TEXT_SUBMIT_STATION: string;
     CONTACT_SUBMIT_BUTTON_TEXT: string;
@@ -67,13 +77,24 @@ export interface IAppConfig {
 
     /** Placeholder Text */
     LOREM_IPSUM: string;
+    LOADING: string;
+    LOADING_ELLIPSES: string;
 
     /** Routes */
+    WEATHER_PAGE_ROUTE: string;
     HOME_PAGE_ROUTE: string;
     ABOUT_PAGE_ROUTE: string;
-    WEATHER_PAGE_ROUTE: string;
-    ASTRONOMY_PAGE_ROUTE: string;
-    SOFTWARE_PAGE_ROUTE: string;
+    WEATHER_GRAPHS_PAGE_ROUTE: string;
+    WEATHER_RADAR_PAGE_ROUTE: string;
+    CONTACT_PAGE_ROUTE: string;
+
+    /** Page Titles */
+    WEATHER_PAGE_TITLE: string;
+    HOME_PAGE_TITLE: string;
+    ABOUT_PAGE_TITLE: string;
+    WEATHER_GRAPHS_PAGE_TITLE: string;
+    WEATHER_RADAR_PAGE_TITLE: string;
+    CONTACT_PAGE_TITLE: string;
 
     /** Footer */
     GITHUB_PROJ_LINK: string;

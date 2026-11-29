@@ -3,6 +3,7 @@
 import { PaddingBar } from '@/components/personal-website/padding-bar';
 import { Button } from '@/components/ui/button';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
+import { PawPrintIcon } from 'lucide-react';
 
 const config: IAppConfig = loadAppConfig();
 const IMAGE_HEIGHT = 500;
@@ -16,10 +17,15 @@ export default function ContactPage() {
             <br></br>
             <div className="flex flex-row">
                 <div>
-                    <div className="h-40 w-90"></div>
+                    <div></div>
                 </div>
                 <div>
-                    <div>{config.CONTACT_TEXT}</div>
+                    <div className="text-lg">
+                        {config.CONTACT_TEXT.replaceAll(
+                            'CONTACT_WEATHERWOLF_INFO',
+                            config.CONTACT_WEATHERWOLF_INFO
+                        )}
+                    </div>
                 </div>
             </div>
             <div className="p-2 text-3xl font-bold">{config.CONTACT_TITLE_SUBMIT_STATION}</div>
@@ -27,13 +33,20 @@ export default function ContactPage() {
             <br></br>
             <div className="flex flex-col">
                 <div>
-                    <div>{config.CONTACT_TEXT_SUBMIT_STATION}</div>
+                    <div className="text-lg">{config.CONTACT_TEXT_SUBMIT_STATION}</div>
                 </div>
+                <br></br>
                 <div className="flex flex-row">
-                    <div className="h-40 w-90"></div>
-                    <Button variant={'outline'}>{config.CONTACT_SUBMIT_BUTTON_TEXT}</Button>
+                    <div>
+                        <PawPrintIcon size={'150'}></PawPrintIcon>
+                    </div>
+                    <div></div>
+                    <div className="mt-auto flex flex-col">
+                        <Button variant={'outline'}>{config.CONTACT_SUBMIT_BUTTON_TEXT}</Button>
+                    </div>
                 </div>
             </div>
+            <br></br>
         </div>
     );
 }

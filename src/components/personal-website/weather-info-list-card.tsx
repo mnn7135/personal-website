@@ -2,6 +2,7 @@ import { IWeatherData } from '@/types/weather/weather-data.domain';
 import InfoListCard from './info-list-card';
 import { ISunDataResult } from '@/types/weather/sun-data.domain';
 import IWeatherHelperService from '@/services/weather/weather-helper.service';
+import { loadAppConfig } from '@/services/configs/app-config.service';
 
 interface WeatherInfoListCardProps {
     cardTitle?: string;
@@ -13,6 +14,7 @@ interface WeatherInfoListCardProps {
 export default function WeatherInfoListCard(props: WeatherInfoListCardProps) {
     const weatherDataDisplay: string[] = [];
     const helperService = new IWeatherHelperService();
+    const config = loadAppConfig();
 
     if (props.sunData) {
         weatherDataDisplay.push(new Date(props.sunData.sunrise).toLocaleTimeString()); // Sunrise
@@ -36,7 +38,9 @@ export default function WeatherInfoListCard(props: WeatherInfoListCardProps) {
         weatherDataDisplay.push(helperService.getUVRisk(props.weatherData.uv)); // UV Index
         weatherDataDisplay.push(props.weatherData.humidity + '%'); // Humidity
         weatherDataDisplay.push(props.weatherData.hourlyrainin + ' in'); // Hourly Rainfall
-        weatherDataDisplay.push(Math.round(props.weatherData.dewPoint) + ' °F'); // Dew Point
+        weatherDataDisplay.push(
+            Math.round(props.weatherData.dewPoint) + ' ' + config.DEGREE_FAHRENHEIGHT
+        ); // Dew Point
     }
 
     return (

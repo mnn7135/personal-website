@@ -34,7 +34,6 @@ export default function DataGraphsPage() {
         <div>
             <div className="p-2 text-left text-3xl font-bold">{config.TOOLS_TITLE}</div>
             <SmallPaddingBar></SmallPaddingBar>
-            <br></br>
             <div className="flex flex-col flex-wrap place-content-around p-4 text-center">
                 <Button disabled={hasSubmittedData || !todayWeatherData} onClick={submitTodayData}>
                     {config.TOOLS_SUBMIT_BUTTON_TEXT}

@@ -66,10 +66,10 @@ export default function WeatherPage() {
                 <WeatherCard
                     day={todayWeatherData?.date ? new Date(todayWeatherData?.date) : new Date()}
                     icon={analysisService?.getCurrentWeatherCondition() ?? ''}
-                    temperature={`${todayWeatherData?.tempf ? Math.round(todayWeatherData?.tempf) : '-'} °F`}
-                    feelsLike={`Feels like ${todayWeatherData?.feelsLike ? Math.round(todayWeatherData?.feelsLike) : '-'} °F`}
+                    temperature={`${todayWeatherData?.tempf ? Math.round(todayWeatherData?.tempf) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    feelsLike={`Feels like ${todayWeatherData?.feelsLike ? Math.round(todayWeatherData?.feelsLike) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
                     weatherDescription={
-                        analysisService?.getCurrentWeatherCondition() ?? 'Loading...'
+                        analysisService?.getCurrentWeatherCondition() ?? config.LOADING
                     }
                 ></WeatherCard>
                 {sunData && todayWeatherData ? (
@@ -79,7 +79,7 @@ export default function WeatherPage() {
                         sunData={sunData}
                     ></WeatherInfoListCard>
                 ) : (
-                    <div>Loading...</div>
+                    <div>{config.LOADING}</div>
                 )}
             </div>
             <br></br>
@@ -91,22 +91,22 @@ export default function WeatherPage() {
                 <WeatherCard
                     day={today ? new Date(today.getTime() + 1 * MS_IN_A_DAY) : new Date()}
                     icon={oneDayPredict?.condition ?? ''}
-                    temperature={`${oneDayPredict?.temperatue ? Math.round(oneDayPredict?.temperatue) : '-'} °F`}
-                    weatherDescription={oneDayPredict?.condition ?? 'Loading...'}
+                    temperature={`${oneDayPredict?.temperatue ? Math.round(oneDayPredict?.temperatue) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    weatherDescription={oneDayPredict?.condition ?? config.LOADING}
                     smallerCard={true}
                 ></WeatherCard>
                 <WeatherCard
                     day={today ? new Date(today.getTime() + 2 * MS_IN_A_DAY) : new Date()}
                     icon={twoDayPredict?.condition ?? ''}
-                    temperature={`${twoDayPredict?.temperatue ? Math.round(twoDayPredict?.temperatue) : '-'} °F`}
-                    weatherDescription={twoDayPredict?.condition ?? 'Loading...'}
+                    temperature={`${twoDayPredict?.temperatue ? Math.round(twoDayPredict?.temperatue) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    weatherDescription={twoDayPredict?.condition ?? config.LOADING}
                     smallerCard={true}
                 ></WeatherCard>
                 <WeatherCard
                     day={today ? new Date(today.getTime() + 3 * MS_IN_A_DAY) : new Date()}
                     icon={threeDayPredict?.condition ?? ''}
-                    temperature={`${threeDayPredict?.temperatue ? Math.round(threeDayPredict?.temperatue) : '-'} °F`}
-                    weatherDescription={threeDayPredict?.condition ?? 'Loading...'}
+                    temperature={`${threeDayPredict?.temperatue ? Math.round(threeDayPredict?.temperatue) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    weatherDescription={threeDayPredict?.condition ?? config.LOADING}
                     smallerCard={true}
                 ></WeatherCard>
             </div>
@@ -115,15 +115,15 @@ export default function WeatherPage() {
                 <WeatherCard
                     day={today ? new Date(today.getTime() + 4 * MS_IN_A_DAY) : new Date()}
                     icon={fourDayPredict?.condition ?? ''}
-                    temperature={`${fourDayPredict?.temperatue ? Math.round(fourDayPredict?.temperatue) : '-'} °F`}
-                    weatherDescription={fourDayPredict?.condition ?? 'Loading...'}
+                    temperature={`${fourDayPredict?.temperatue ? Math.round(fourDayPredict?.temperatue) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    weatherDescription={fourDayPredict?.condition ?? config.LOADING}
                     smallerCard={true}
                 ></WeatherCard>
                 <WeatherCard
                     day={today ? new Date(today.getTime() + 5 * MS_IN_A_DAY) : new Date()}
                     icon={fiveDayPredict?.condition ?? ''}
-                    temperature={`${fiveDayPredict?.temperatue ? Math.round(fiveDayPredict?.temperatue) : '-'} °F`}
-                    weatherDescription={fiveDayPredict?.condition ?? 'Loading...'}
+                    temperature={`${fiveDayPredict?.temperatue ? Math.round(fiveDayPredict?.temperatue) : '-'} ${config.DEGREE_FAHRENHEIGHT}`}
+                    weatherDescription={fiveDayPredict?.condition ?? config.LOADING}
                     smallerCard={true}
                 ></WeatherCard>
             </div>

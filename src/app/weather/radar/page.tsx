@@ -16,11 +16,12 @@ export default function LiveRadarPage() {
             <div className="p-2">
                 <iframe
                     src={weatherConfig.LIVE_RADAR_URL}
-                    className="h-150 w-full border border-r-8 border-solid"
+                    className="h-140 w-full"
                     loading="lazy"
                     sandbox="allow-scripts allow-same-origin disallow-popups"
                 ></iframe>
             </div>
+            <br></br>
         </div>
     );
 }

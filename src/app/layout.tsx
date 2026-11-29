@@ -39,7 +39,7 @@ export default function RootLayout({
                         <div className="p-2">{children}</div>
                         <SmallPaddingBar></SmallPaddingBar>
                         <div className="p-2">
-                            {config.ATTRIBUTION}
+                            {config.ATTRIBUTION + ' |'}
                             &nbsp;
                             <a
                                 style={{ color: 'blue' }}

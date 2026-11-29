@@ -2,8 +2,10 @@
 
 import { PaddingBar } from '@/components/personal-website/padding-bar';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
+import Image from 'next/image';
 
 const config: IAppConfig = loadAppConfig();
+const IMAGE_SIZE = 300;
 
 export default function AboutPage() {
     return (
@@ -13,21 +15,30 @@ export default function AboutPage() {
             <br></br>
             <div className="flex flex-row">
                 <div>
-                    <div className="h-20 w-90"></div>
+                    <div></div>
                 </div>
                 <div>
-                    <div>{config.ABOUT_TEXT_ONE}</div>
+                    <div className="text-lg">{config.ABOUT_TEXT_ONE}</div>
                 </div>
             </div>
             <br></br>
             <div className="flex flex-row">
                 <div>
-                    <div>{config.ABOUT_TEXT_TWO}</div>
-                </div>
-                <div>
-                    <div className="h-20 w-90"></div>
+                    <div className="text-lg">{config.ABOUT_TEXT_TWO}</div>
                 </div>
             </div>
+            <br></br>
+            <div>
+                <div className="flex justify-center">
+                    <Image
+                        src={config.PERSONAL_IMG_SRC}
+                        alt={config.PERSONAL_IMG_ALT}
+                        width={IMAGE_SIZE}
+                        height={IMAGE_SIZE}
+                    ></Image>
+                </div>
+            </div>
+            <br></br>
         </div>
     );
 }
