@@ -2,13 +2,21 @@
     "PERSONAL_IMG_ALT": "A picture of me.",
     "PERSONAL_IMG_SRC": "https://i.imgur.com/pAlK6w0.jpeg",
 
+    "WEBSITE_NAME": "WeatherWolf",
+    "WEATHER_LOCATION": "Victor, NY",
+    "HOME_DESCRIPTION": "The WeatherWolf homepage.",
+    "WEATHER_GRAPHS_DESCRIPTION": "Live and Historical data from our region.",
+    "ABOUT_DESCRIPTION": "About the WeatherWolf team and our mission.",
+    "WEATHER_RADAR_DESCRIPTION": "Live radar for the Finger Lakes Region.",
+    "CONTACT_DESCRIPTION": "How you can reach or us, or join the WeatherWolf network!",
+
     "WEATHER_TITLE": "Current Conditions",
     "FORECAST_SECTION": "5-Day Forecast",
     "FEELS_LIKE_LABEL": "Feels Like",
     "HIGH_LABEL": "High",
     "LOW_LABEL": "Low",
     "WIND_LABEL": "Wind",
-    "DEGREE_FAHRENHEIGHT": "° F",
+    "DEGREE_FAHRENHEIGHT": "°F",
     "RIGHT_NOW_CONDITIONS_SECTION": "Right Now | Current Conditions",
     "INCHES": "in",
     "PRESSURE_MBAR": "mbar",
@@ -39,18 +47,19 @@
     "HOME_TITLE_TOP": "Be",
     "HOME_TITLE_MID": "Weather aWERE,",
     "HOME_TITLE_BTM": "Finger Lakes!",
-    "HOME_TEXT_ONE": "placeholder home text 1",
-    "HOME_TEXT_TWO": "placeholder home text 2",
+    "HOME_TEXT_ONE": "Providing weather information and forecasts for the Finger Lakes Region, WeatherWolf is a weather service here to serve the local community! Using Personal Weather Stations (PWSs), we are able to collect data for our region to serve as a place for historical research on the weather, while also forecasting and providing real-time alerts for our region. This service also provides an readily-accessible means to view the NWS radar for our area. Be Weather aWERE(Wolf), Finger Lakes!",
+    "HOME_TEXT_TWO": "In the last few years, the weather for our region has been becoming more extreme and unpredictable. High-wind events have resulted in major property damage and felled trees. In some parts of our region, the clean-up process will be an ongoing effort for years to come. While we often think of the weather when we want to go somewhere for the day, we need to be weather aWERE for as long of a period as we can, and we need to strive for better education in regards to meteorology. By staying informed and learning about the weather, we can all achieve a safer, more prepared Finger Lakes for whatever the weather brings.",
 
     "ABOUT_TITLE": "About WeatherWolf",
-    "ABOUT_TEXT_ONE": "about placeholder 1",
-    "ABOUT_TEXT_TWO": "about placeholder 2",
+    "ABOUT_TEXT_ONE": "WeatherWolf is a service to provide real-time and accurate weather data and forecasting for the Finger Lakes Region. Based just outside of the city of Canandaigua, NY, we hope to provide alerts and forecasts to keep the region informed and prepared. Using weather stations across the region, we can offer better forecasts for the region by responding reactively to new data to provide the most up-to-date alerts. As our network expands, we can provide more relevant and accurate forecasts so we can be weather aWERE, Finger Lakes!",
+    "ABOUT_TEXT_TWO": "I developed WeatherWolf to help the Finger Lakes region while also making use of my personal weather station (PWS) to bring real-time data and forecasting to the region. Weather conditions can change unpredictability and forecasts can often be for a blanket area, while using local stations provides more discerning information about current and future conditions. I've always had a passion for the weather, and using all of the tools at my disposal and my Software Engineering knowledge, I was able to unite and bring all of these experiences into a single platform. So let's all be weather aWERE! Let's also support the field meteorologists who provide live coverage of weather events to keep people informed in our region and across the country! We also very much appreciate the meteorologists behind the scenes and on your screen for the work they do to issue forecasts and alerts and keeping us informed.",
 
     "CONTACT_TITLE": "Contact",
-    "CONTACT_TEXT": "placeholder text contact 1",
+    "CONTACT_TEXT": "Want to reach out? The best way to reach us is our email CONTACT_WEATHERWOLF_INFO. Whether you're looking for more weather knowledge, wanting to get involved with making the Finger Lakes region more aWERE, seeking to add your weather station to our network directly, or have further questions, CONTACT_WEATHERWOLF_INFO is where you'll want to direct your messages to!",
+    "CONTACT_WEATHERWOLF_INFO": "placeholder@domain.com",
     "CONTACT_TITLE_SUBMIT_STATION": "Submit a Weather Station",
-    "CONTACT_TEXT_SUBMIT_STATION": "placeholder text contact 2",
-    "CONTACT_SUBMIT_BUTTON_TEXT": "Submit",
+    "CONTACT_TEXT_SUBMIT_STATION": "Want to join the WeatherWolf network? Submit the details of your personal weather station below, where it'll be securely stored in our database. With every station added to our service, we can provide expanded and more accurate forecasts for the Finger Lakes region! We hope you'll consider adding your PWS to the WeatherWolf network!",
+    "CONTACT_SUBMIT_BUTTON_TEXT": "Submit Station Info",
 
     "RADAR_TITLE": "Live Radar",
 
@@ -59,13 +68,23 @@
     "WEATHER_GRAPHS_LOCATION": "Victor, NY (Phoenix Station)",
 
     "LOREM_IPSUM": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "LOADING": "Loading",
+    "LOADING_ELLIPSES": "Loading...",
 
-    "HOME_PAGE_ROUTE": "home",
-    "ABOUT_PAGE_ROUTE": "home/about",
-    "WEATHER_PAGE_ROUTE": "projects/weather",
-    "ASTRONOMY_PAGE_ROUTE": "projects/astronomy",
-    "SOFTWARE_PAGE_ROUTE": "projects/software",
+    "WEATHER_PAGE_ROUTE": "/weather",
+    "HOME_PAGE_ROUTE": "/home",
+    "ABOUT_PAGE_ROUTE": "/about",
+    "WEATHER_GRAPHS_PAGE_ROUTE": "/weather/graphs",
+    "WEATHER_RADAR_PAGE_ROUTE": "/weather/radar",
+    "CONTACT_PAGE_ROUTE": "/contact",
+
+    "WEATHER_PAGE_TITLE": "Weather",
+    "HOME_PAGE_TITLE": "Home",
+    "ABOUT_PAGE_TITLE": "About",
+    "WEATHER_GRAPHS_PAGE_TITLE": "Data Graphs",
+    "WEATHER_RADAR_PAGE_TITLE": "Live Radar",
+    "CONTACT_PAGE_TITLE": "Contact",
 
     "GITHUB_PROJ_LINK": "https://github.com/mnn7135/personal-website/",
-    "ATTRIBUTION": "Programmed by Michael Nersinger |"
+    "ATTRIBUTION": "Developed by Michael Nersinger"
 }
