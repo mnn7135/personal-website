@@ -72,7 +72,7 @@ export function WebsiteNavagationMenu() {
                         <NavigationMenuTrigger>
                             <MenuIcon></MenuIcon>
                         </NavigationMenuTrigger>
-                        <NavigationMenuContent className="absolute w-55">
+                        <NavigationMenuContent className="absolute z-100 w-55">
                             <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
                                 <li className="row-span-3">
                                     <NavigationMenuLink asChild>

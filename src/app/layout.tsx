@@ -6,6 +6,8 @@ import { SmallPaddingBar } from '@/components/personal-website/padding-bar';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
 import WeatherDataProvider from '@/components/providers/weatherDataProvider';
 
+const config: IAppConfig = loadAppConfig();
+
 const geistSans = Geist({
     variable: '--font-geist-sans',
     subsets: ['latin']
@@ -17,11 +19,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: 'WeatherWolf',
-    description: 'Providing weather coverage for the Finger Lakes Region. Be weather aWERE!'
+    title: config.WEBSITE_NAME,
+    description: config.WEBSITE_DESCRIPTION
 };
-
-const config: IAppConfig = loadAppConfig();
 
 export default function RootLayout({
     children
