@@ -3,6 +3,7 @@
     "PERSONAL_IMG_SRC": "https://i.imgur.com/pAlK6w0.jpeg",
 
     "WEBSITE_NAME": "WeatherWolf",
+    "WEBSITE_DESCRIPTION": "Providing weather coverage for the Finger Lakes Region. Be weather aWERE!",
     "WEATHER_LOCATION": "Victor, NY",
     "HOME_DESCRIPTION": "The WeatherWolf homepage.",
     "WEATHER_GRAPHS_DESCRIPTION": "Live and Historical data from our region.",

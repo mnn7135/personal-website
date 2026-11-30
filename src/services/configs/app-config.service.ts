@@ -7,6 +7,7 @@ export interface IAppConfig {
 
     /** Nav Menu */
     WEBSITE_NAME: string;
+    WEBSITE_DESCRIPTION: string;
     WEATHER_LOCATION: string;
     HOME_DESCRIPTION: string;
     WEATHER_GRAPHS_DESCRIPTION: string;
