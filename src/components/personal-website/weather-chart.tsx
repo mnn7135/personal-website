@@ -109,8 +109,7 @@ export function WeatherChart(props: WeatherChartProps) {
         for (const row of props.historicalData) {
             if (count % 2 == 0) {
                 historicalData.push({
-                    ...row,
-                    baromabsin: helperService.getPressureInMbar(row.baromabsin)
+                    ...row
                 });
             }
             count++;
