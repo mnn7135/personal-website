@@ -1,9 +1,9 @@
 'use client';
 
-import InfoListCard from '@/components/personal-website/info-list-card';
-import { SmallPaddingBar } from '@/components/personal-website/padding-bar';
-import WeatherCard from '@/components/personal-website/weather-card';
-import WeatherInfoListCard from '@/components/personal-website/weather-info-list-card';
+import InfoListCard from '@/components/weather-wolf/info-list-card';
+import { SmallPaddingBar } from '@/components/weather-wolf/padding-bar';
+import WeatherCard from '@/components/weather-wolf/weather-card';
+import WeatherInfoListCard from '@/components/weather-wolf/weather-info-list-card';
 import { useWeatherContext } from '@/components/providers/weatherDataProvider';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
 import { IWeatherForecast } from '@/types/weather/weather-data.domain';

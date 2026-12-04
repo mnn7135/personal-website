@@ -1,7 +1,7 @@
 'use client';
 
-import { PaddingBar } from '@/components/personal-website/padding-bar';
-import { WeatherChart } from '@/components/personal-website/weather-chart';
+import { PaddingBar } from '@/components/weather-wolf/padding-bar';
+import { WeatherChart } from '@/components/weather-wolf/weather-chart';
 import { useWeatherContext } from '@/components/providers/weatherDataProvider';
 import { Button } from '@/components/ui/button';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
