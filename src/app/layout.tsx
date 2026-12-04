@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
-import { WebsiteNavagationMenu } from '@/components/personal-website/website-nav';
-import { SmallPaddingBar } from '@/components/personal-website/padding-bar';
+import { WebsiteNavagationMenu } from '@/components/weather-wolf/website-nav';
+import { SmallPaddingBar } from '@/components/weather-wolf/padding-bar';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
 import WeatherDataProvider from '@/components/providers/weatherDataProvider';
 

@@ -1,6 +1,6 @@
 'use client';
 
-import { PaddingBar } from '@/components/personal-website/padding-bar';
+import { PaddingBar } from '@/components/weather-wolf/padding-bar';
 import { IAppConfig, loadAppConfig } from '@/services/configs/app-config.service';
 import { PawPrintIcon } from 'lucide-react';
 

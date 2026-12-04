@@ -1,11 +1,13 @@
-# Michael's Personal Website
+# WeatherWolf
 
-An application that's more or less a digital resume, and a couple of tools for me.
+An application that provides weather information and forecasts for the Finger Lakes Region, be Weather aWERE!
 
 This application was built with the following technologies:
 
 - NextJS: [https://nextjs.org/](https://nextjs.org/)
 - Jest: [https://jestjs.io/](https://jestjs.io/)
+- NeonDB [https://neon.com/](https://neon.com/)
+- Vercel [https://vercel.com/](https://vercel.com/)
 
 UI Components provided by the shadcn library: [https://ui.shadcn.com/](https://ui.shadcn.com/)
 
